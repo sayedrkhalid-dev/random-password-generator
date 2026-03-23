@@ -1,0 +1,100 @@
+/* Reset CSS */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Root elements */
+:root{
+    --primary-color: rgba(255, 255, 255, .8);
+    --secondary-color: rgb(0, 165, 255);
+    --action-color: rgb(14, 41, 84);
+}
+
+/* Dark mode toggle*/
+.dark-theme-toggle{
+    --primary-color: rgb(14, 41, 84);
+    --secondary-color: rgb(0, 165, 255);
+    --action-color: rgba(255, 255, 255, .8);
+}
+
+/* Body CSS */
+body{
+    font-family: 'Roboto', sans-serif;
+    background-color: var(--primary-color);
+    color: var(--action-color);
+}
+
+/* Header Section start */
+#header-section, #main-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 16px;
+    
+}
+.container{
+    width: 1100px;
+}
+#top-nav{
+    height: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--secondary-color);
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 8px;
+    transition: box-shadow .3s;
+}
+#top-nav:hover{
+    box-shadow: 0 0px 16px 0 rgba(0, 0, 0, 0.1), 0 0px 20px 0 rgba(0, 0, 0, 0.1);
+}
+.name-area span{
+    font-size: 20px;
+    cursor: pointer;
+}
+.toggle{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.toggle li{
+    list-style-type: none;
+    cursor: pointer;
+}
+.material-symbols-outlined {
+  font-variation-settings:
+  'FILL' 1,
+  'wght' 400,
+  'GRAD' 0,
+  'opsz' 48
+  ;
+}
+/* Header Section end */
+
+.password{
+    width: 300px;
+    margin: 100px auto 0 auto;
+}
+.password form, .password form input{
+    width: 100%;
+    height: 50px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+}
+.password form input:first-child{
+    padding-left: 20px;
+    border: 1px solid var(--action-color);
+    font-size: 18px;
+}
+.password form input:last-child{
+    margin-top: 10px;
+    cursor: pointer;
+    background-color: var(--secondary-color);
+    color: #fff;
+    border: none;
+    font-size: 22px;
+}
